@@ -1,6 +1,7 @@
 from fastapi import FastAPI
+from core.config import settings
 
-app = FastAPI(title="Blog",version="0.1.0")
+app = FastAPI(title=settings.POJECT_TITLE,version=settings.POJECT_VERSION)
 
 @app.get("/")
 def hello():
